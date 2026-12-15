@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    color: #0a224e;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.92), rgba(239, 246, 255, 0.85));
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(15, 61, 145, 0.12);
+    box-shadow: 0 10px 30px -14px rgba(10, 34, 78, 0.12);
+  }
+
+  .glass-panel-hover {
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.28s ease,
+      box-shadow 0.28s ease;
+  }
+
+  .glass-panel-hover:hover {
+    transform: translateY(-4px);
+    border-color: rgba(30, 100, 216, 0.34);
+    box-shadow: 0 22px 44px -16px rgba(15, 61, 145, 0.2);
+  }
+
+  .tech-grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(15, 61, 145, 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(15, 61, 145, 0.045) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+
+  .text-gradient-ifet {
+    background: linear-gradient(120deg, #0a224e 0%, #1e64d8 58%, #0284c7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+/* Clean light scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 61, 145, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(15, 61, 145, 0.45);
+}
